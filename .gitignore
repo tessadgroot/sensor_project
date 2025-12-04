@@ -1,0 +1,21 @@
+# Virtuele omgeving
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VSCode settings
+.vscode/
+
+# MacOS system files
+.DS_Store
+
+# Logs
+*.log
+
+# Jupyter checkpoints (als je notebooks gebruikt)
+.ipynb_checkpoints/
