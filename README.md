@@ -1,54 +1,27 @@
-\# Sensor Aggregation Project
+----
 
+# **Sensor Aggregation Project**
 
+A small Python project where I’m practicing object-oriented programming using a practical example: managing sensor data and calculating simple statistics like minimum, maximum, and average values.
 
-A beginner-friendly Python project demonstrating object-oriented programming with a real-world inspired use case: managing sensor data and computing aggregated values such as minimum, maximum, and average.  
+This project is part of my learning journey toward software engineering and data engineering.
 
-This project is part of my learning path toward software engineering and data engineering.
+----
 
+## 📌 Features
 
+#### Sensor class with:
 
----
+- value
+- status (e.g. VALID / INVALID)
+- timestamp
 
+#### SensorGroup class that:
 
+- Filters valid sensors
+- Calculates min, max, and average values
 
-\## 📌 Features
+#### Other highlights:
 
-
-
-\- \*\*Sensor class\*\* with:
-
-&nbsp; - `value`
-
-&nbsp; - `status` (e.g. `VALID`/`INVALID`)
-
-&nbsp; - `timestamp`
-
-\- \*\*SensorGroup class\*\* that:
-
-&nbsp; - Filters valid sensors
-
-&nbsp; - Computes \*\*min\*\*, \*\*max\*\*, and \*\*average\*\* values
-
-\- Clean OOP structure
-
-\- Simple example usage in `main.py`
-
-\- Easily extendable for:
-
-&nbsp; - Data validation
-
-&nbsp; - Time-based filtering
-
-&nbsp; - Rolling averages
-
-&nbsp; - Export to CSV, JSON, etc.
-
-
-
----
-
-
-
-\## 🗂️ Project Structure
-
+- Clean and simple OOP structure
+- Example script included in main.py
